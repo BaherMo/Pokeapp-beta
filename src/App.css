@@ -1,0 +1,177 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.shipping-marquee {
+  will-change: transform;
+  min-width: 200%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.snow-animation {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: snow-fall linear infinite;
+}
+
+.snowflake:nth-child(1)  { left: 5%;  animation-duration: 4s; animation-delay: 0s; }
+.snowflake:nth-child(2)  { left: 10%; animation-duration: 5s; animation-delay: 1s; }
+.snowflake:nth-child(3)  { left: 15%; animation-duration: 6s; animation-delay: 2s; }
+.snowflake:nth-child(4)  { left: 20%; animation-duration: 4.5s; animation-delay: 1.5s; }
+.snowflake:nth-child(5)  { left: 25%; animation-duration: 5.5s; animation-delay: 0.5s; }
+.snowflake:nth-child(6)  { left: 30%; animation-duration: 6.5s; animation-delay: 2.5s; }
+.snowflake:nth-child(7)  { left: 35%; animation-duration: 4.2s; animation-delay: 1.2s; }
+.snowflake:nth-child(8)  { left: 40%; animation-duration: 5.2s; animation-delay: 0.2s; }
+.snowflake:nth-child(9)  { left: 45%; animation-duration: 6.2s; animation-delay: 2.2s; }
+.snowflake:nth-child(10) { left: 50%; animation-duration: 4.8s; animation-delay: 1.8s; }
+.snowflake:nth-child(11) { left: 55%; animation-duration: 5.8s; animation-delay: 0.8s; }
+.snowflake:nth-child(12) { left: 60%; animation-duration: 6.8s; animation-delay: 2.8s; }
+.snowflake:nth-child(13) { left: 65%; animation-duration: 4.3s; animation-delay: 1.3s; }
+.snowflake:nth-child(14) { left: 70%; animation-duration: 5.3s; animation-delay: 0.3s; }
+.snowflake:nth-child(15) { left: 75%; animation-duration: 6.3s; animation-delay: 2.3s; }
+.snowflake:nth-child(16) { left: 80%; animation-duration: 4.6s; animation-delay: 1.6s; }
+.snowflake:nth-child(17) { left: 85%; animation-duration: 5.6s; animation-delay: 0.6s; }
+.snowflake:nth-child(18) { left: 90%; animation-duration: 6.6s; animation-delay: 2.6s; }
+.snowflake:nth-child(19) { left: 95%; animation-duration: 4.1s; animation-delay: 1.1s; }
+.snowflake:nth-child(20) { left: 98%; animation-duration: 5.1s; animation-delay: 0.1s; }
+
+@keyframes snow-fall {
+  0% { top: -10px; opacity: 0.7; }
+  80% { opacity: 0.7; }
+  100% { top: 64px; opacity: 0; }
+}
+
+.footer-main {
+  background: #181818;
+  color: #eee;
+  padding: 40px 0 0 0;
+  font-family: inherit;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 32px;
+}
+
+.footer-title {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.footer-title.quick,
+.footer-title:not(.quick) {
+  color: #ff2d2d;
+}
+
+.footer-columns ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-columns li {
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.footer-langs select {
+  margin-right: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.footer-follow {
+  background: #a78bfa;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-payments span {
+  font-size: 1.5rem;
+  margin-right: 8px;
+}
+
+.footer-copyright {
+  margin-bottom: 8px;
+  color: #aaa;
+}
+
+.footer-rating {
+  color: #fff;
+  font-size: 1.1rem;
+}

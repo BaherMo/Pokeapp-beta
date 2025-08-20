@@ -1,0 +1,215 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: #f8f8ff; 
+}
+.product-details-container {
+  display: flex;
+  gap: 48px;
+  margin: 40px auto;
+  max-width: 1200px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.product-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 400px;
+  margin-top: 32px; 
+}
+
+.product-main-image {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+.product-info {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-info h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.product-reviews {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.review-count {
+  color: #444;
+  font-size: 1rem;
+}
+
+.product-price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.product-tax-shipping {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.product-purchase-options {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.custom-radio {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  cursor: pointer;
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 4px;
+  user-select: none;
+}
+
+.custom-radio input[type="radio"] {
+  opacity: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.radio-mark {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border: 2px solid #a78bfa;
+  border-radius: 50%;
+  transition: border-color 0.2s;
+}
+
+.custom-radio input[type="radio"]:checked ~ .radio-mark {
+  background-color: #a78bfa;
+  border-color: #6dd5ed;
+}
+
+.radio-mark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.custom-radio input[type="radio"]:checked ~ .radio-mark:after {
+  display: block;
+}
+
+.custom-radio .radio-mark:after {
+  left: 5px;
+  top: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+  content: "";
+  position: absolute;
+}
+
+.product-size {
+  margin-bottom: 16px;
+}
+
+.product-size label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.product-size select {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #a78bfa 0%, #6dd5ed 100%);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 24px;
+  padding: 16px 0;
+  margin: 18px 0 16px 0;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  background: linear-gradient(90deg, #6dd5ed 0%, #a78bfa 100%);
+}
+
+.payment-icons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.payment-icons img {
+  height: 32px;
+  width: auto;
+}
+
+.product-review-box {
+  background: #f8f8ff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 18px;
+  box-shadow: 0 2px 8px rgba(167,139,250,0.08);
+  color: #333;
+  width: 100%;
+}
+
+.product-review-box h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: #a78bfa;
+}
+
+/* Add to your nav bar CSS file or App.css */
+.top-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
